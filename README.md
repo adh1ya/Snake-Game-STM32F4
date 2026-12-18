@@ -3,6 +3,7 @@
 Classic Snake Game implemented on an **STM32F401CCU6 Black Pill** microcontroller using an **SSD1306 0.96" I2C OLED Display**, **KY-023 Analog Joystick**, and a **KY-012 Passive Buzzer**.
 
 ![Demo Snake Game](assets/demo.gif)
+*Note: Please wait a moment for the demo GIF to finish loading.*
 
 ## Features
 - **Smooth OLED Graphics**: Custom minimalist 5x7 font rendering and grid-based gameplay on a 128x64 SSD1306 OLED via I2C.
