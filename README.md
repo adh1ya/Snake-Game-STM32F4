@@ -16,14 +16,23 @@ Classic Snake Game implemented on an **STM32F401CCU6 Black Pill** microcontrolle
 - SSD1306 0.96-inch I2C OLED Display (128x64)
 - KY-023 Dual-Axis Analog Joystick Module
 - KY-012 Passive Buzzer Module
-- 220Ω Resistor & 100nF Ceramic Capacitor
+- 220Ω Resistor & 100nF Ceramic Capacitor *(not used during breadboard testing)*
 - ST-Link V2 Programmer & Breadboard with jumper wires
 
 ## Software Requirements
 - **STM32CubeMX** (for peripheral & pinout configuration)
 - **STM32CubeIDE** (for coding, building, and flashing firmware)
 
+## Schematic & Breadboard Setup
+
+### Circuit Schematic
+![Circuit Schematic](assets/schematic.jpg)
+
+### Breadboard Prototype
+![Breadboard Setup](assets/breadboard.jpg)
+
 ## Connections
+> **Note:** The wiring connections listed below are currently based on the **breadboard prototype testing** setup. The **220Ω resistor** and **100nF ceramic capacitor** shown in the schematic were **not used** during this breadboard test.
 
 ### OLED Display (SSD1306)
 * VCC to 3.3V
@@ -42,7 +51,3 @@ Classic Snake Game implemented on an **STM32F401CCU6 Black Pill** microcontrolle
 * VCC to 3.3V
 * I/O to PA8
 * GND to GND
-
-## Future Improvements
-- Persist `best_score` in STM32 internal Flash memory so it survives power cycles.
-- Add selectable speed/difficulty levels.
